@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Luis Barajas 👋</h1>
 
 <h3 align="center">
-Junior Full Stack Developer | Software Engineering Student
+Junior Software Developer | Software Engineering Student
 </h3>
 
 ## About Me
